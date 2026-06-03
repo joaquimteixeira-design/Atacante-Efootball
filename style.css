@@ -1,0 +1,73 @@
+/* 1. ALTERAÇÃO DE FONTES E CORES DE FUNDO/TEXTO DO SITE */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #2c3e50;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* 5. ESPAÇAMENTO E 6. LARGURA/ALTURA DO CONTAINER */
+.container {
+    max-width: 750px;
+    width: 90%;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 35px;
+    /* 4. BORDAS */
+    border: 1px solid #e1e8ed;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    /* CENTRALIZAR O CONTEÚDO DENTRO DO CONTAINER */
+    text-align: center;
+}
+
+/* 3. ALINHAMENTO E TAMANHO DE TEXTOS */
+h1 {
+    font-size: 2.8rem; /* Tamanho aumentado */
+    color: #d9534f;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 2rem; /* Tamanho aumentado */
+    color: #2c3e50;
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.25rem; /* Tamanho aumentado */
+    margin-bottom: 25px;
+    text-align: center; /* Centralizado conforme solicitado */
+}
+
+/* 7. ESTILIZAÇÃO DE IMAGENS */
+img {
+    display: block;
+    width: 100%;
+    max-width: 400px; /* Largura um pouco maior para acompanhar o texto */
+    height: auto;
+    margin: 25px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    border: 2px solid #3498db;
+}
+
+/* ESTILIZAÇÃO E CENTRALIZAÇÃO DAS LISTAS */
+ol, ul {
+    list-style-position: inside; /* Garante que os números/bolinhas fiquem centralizados junto */
+    padding: 0;
+    margin: 0 auto 25px auto;
+    max-width: 400px; /* Limita a largura para a centralização ficar bonita */
+}
+
+li {
+    font-size: 1.2rem; /* Tamanho aumentado */
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    border: 1px solid #e1e8ed;
+}
